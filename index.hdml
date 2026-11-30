@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BailanClass · ຮຽນ ຟີຊິກ ເຄມີ ຄະນິດ ຊີວະ ພາສາລາວ ມ.4–ມ.7</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans Lao', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      scroll-behavior: smooth;
+    }
+    .subject-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .subject-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px -8px rgba(37, 99, 235, 0.15);
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Sticky Navbar (ບໍ່ມີປຸ່ມລົງທະບຽນ/ເຂົ້າສູ່ລະບົບ) -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
+          B
+        </div>
+        <span class="font-extrabold text-xl tracking-tight text-slate-900">
+          Bailan<span class="text-blue-600">Class</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#subjects" class="hover:text-blue-600 transition">ວິຊາຮຽນ</a>
+        <a href="#features" class="hover:text-blue-600 transition">ຫ້ອງທົດລອງ & ແກ້ໂຈດ</a>
+        <a href="#pricing" class="hover:text-blue-600 transition">ແພັກເກດ Premium</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#subjects" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition">
+          ເລີ່ມຮຽນທັນທີ
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-14 pb-16 px-4 sm:px-6 bg-gradient-to-b from-blue-50/70 to-transparent">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 text-blue-700 text-xs sm:text-sm font-semibold mb-6">
+        <span>📚 5 ວິຊາ</span>
+        <span>·</span>
+        <span>510 ບົດຮຽນ</span>
+        <span>·</span>
+        <span>138 ແບບສອບ</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight mb-5">
+        ບົດຮຽນ ຟີຊິກ · ເຄມີ · ຄະນິດ · ຊີວະ · ພາສາລາວ <span class="text-blue-600">ມ.4–ມ.7</span>
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
+        ຮຽນຜ່ານສະໄລ້ ພ້ອມແບບສອບ, ຫ້ອງທົດລອງສະເໝືອນຈິງ ແລະ ເຄື່ອງແກ້ໂຈດໃນແອັບດຽວ — ເປີດເຂົ້າຮຽນໄດ້ທັນທີໂດຍບໍ່ຕ້ອງລົງທະບຽນ.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3.5">
+        <a href="#subjects" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base shadow-md shadow-blue-600/20 transition">
+          ເລືອກວິຊາຮຽນຟຣີ
+        </a>
+        <a href="#pricing" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-bold text-base transition">
+          ເບິ່ງແພັກເກດ Premium
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects Section -->
+  <section id="subjects" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">ເລືອກວິຊາ ແລະ ຊັ້ນຮຽນ</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">ກົດເລືອກຊັ້ນຮຽນ ຫຼື ກົດໃສ່ບັດວິຊາເພື່ອທົດລອງຮຽນ ແລະ ແກ້ແບບສອບໄດ້ທັນທີ</p>
+      </div>
+
+      <!-- Grade Filter -->
+      <div class="inline-flex bg-slate-200/70 p-1 rounded-xl self-start">
+        <button onclick="filterGrade('all')" class="grade-btn active px-3.5 py-1.5 rounded-lg text-sm font-bold bg-white text-blue-600 shadow-sm transition" data-grade="all">ທັງໝົດ</button>
+        <button onclick="filterGrade('ມ.4')" class="grade-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition" data-grade="ມ.4">ມ.4</button>
+        <button onclick="filterGrade('ມ.5')" class="grade-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition" data-grade="ມ.5">ມ.5</button>
+        <button onclick="filterGrade('ມ.6')" class="grade-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition" data-grade="ມ.6">ມ.6</button>
+        <button onclick="filterGrade('ມ.7')" class="grade-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition" data-grade="ມ.7">ມ.7</button>
+      </div>
+    </div>
+
+    <!-- Subject Cards Grid -->
+    <div id="subjects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Physics -->
+      <div onclick="openLessonModal('physics')" class="subject-card cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between" data-grades="ມ.4,ມ.5,ມ.6,ມ.7">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl">⚡</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">Physics</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">ຟີຊິກ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            ແຮງ, ການເຄື່ອນທີ່, ໄຟຟ້າ, ແສງ. ມີສະໄລ້ ແລະ ຊິມທົດລອງ
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+          <div class="flex gap-1.5 text-xs font-bold text-slate-500">
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.4</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.5</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.6</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.7</span>
+          </div>
+          <span class="text-sm font-bold text-blue-600">ເຂົ້າຮຽນ →</span>
+        </div>
+      </div>
+
+      <!-- Chemistry -->
+      <div onclick="openLessonModal('chemistry')" class="subject-card cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between" data-grades="ມ.4,ມ.5,ມ.6,ມ.7">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl">🧪</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">Chemistry</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">ເຄມີ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            ທາດ, ປະຕິກິລິຍາ, ສົມຜົນເຄມີ. ທົດລອງໄດ້ໂດຍບໍ່ຕ້ອງມີແລັບ
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+          <div class="flex gap-1.5 text-xs font-bold text-slate-500">
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.4</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.5</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.6</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.7</span>
+          </div>
+          <span class="text-sm font-bold text-emerald-600">ເຂົ້າຮຽນ →</span>
+        </div>
+      </div>
+
+      <!-- Mathematics -->
+      <div onclick="openLessonModal('math')" class="subject-card cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between" data-grades="ມ.4,ມ.5,ມ.6,ມ.7">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl">📐</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">Mathematics</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">ຄະນິດສາດ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            ພີຊະຄະນິດ, ເລຂາຄະນິດ, ໄຕມຸມ. ມີກາຟທີ່ປັບຄ່າໄດ້
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+          <div class="flex gap-1.5 text-xs font-bold text-slate-500">
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.4</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.5</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.6</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.7</span>
+          </div>
+          <span class="text-sm font-bold text-indigo-600">ເຂົ້າຮຽນ →</span>
+        </div>
+      </div>
+
+      <!-- Biology -->
+      <div onclick="openLessonModal('biology')" class="subject-card cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between" data-grades="ມ.4,ມ.5,ມ.6,ມ.7">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center text-2xl">🧬</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-600 bg-teal-50 px-2.5 py-1 rounded-md">Biology</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">ຊີວະ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            ເຊວ, ຮ່າງກາຍ, ພັນທຸກຳ, ລະບົບນິເວດ
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+          <div class="flex gap-1.5 text-xs font-bold text-slate-500">
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.4</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.5</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.6</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.7</span>
+          </div>
+          <span class="text-sm font-bold text-teal-600">ເຂົ້າຮຽນ →</span>
+        </div>
+      </div>
+
+      <!-- Lao Language -->
+      <div onclick="openLessonModal('lao')" class="subject-card cursor-pointer bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between" data-grades="ມ.4,ມ.5,ມ.6,ມ.7">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl">📖</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md">ພາສາລາວ</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">ພາສາລາວ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            ການອ່ານ, ການຂຽນ, ການຟັງ-ການເວົ້າ ແລະ ຫຼັກໄວຍາກອນ
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+          <div class="flex gap-1.5 text-xs font-bold text-slate-500">
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.4</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.5</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.6</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded">ມ.7</span>
+          </div>
+          <span class="text-sm font-bold text-amber-600">ເຂົ້າຮຽນ →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Tools Highlight -->
+  <section id="features" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="bg-slate-900 rounded-3xl p-6 sm:p-10 text-white grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-4 rounded-2xl bg-slate-800/70 border border-slate-700">
+        <div class="text-2xl mb-3">🖥️</div>
+        <h3 class="font-bold text-lg mb-1.5">ສະໄລ້ & ຊິມທົດລອງ</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          ເຂົ້າໃຈບົດຮຽນຍາກໆ ຜ່ານພາບຈຳລອງການເຄື່ອນທີ່, ກາຟຄະນິດສາດ ແລະ ການທົດລອງເຄມີໂດຍບໍ່ຕ້ອງມີຫ້ອງແລັບ.
+        </p>
+      </div>
+      <div class="p-4 rounded-2xl bg-slate-800/70 border border-slate-700">
+        <div class="text-2xl mb-3">🧮</div>
+        <h3 class="font-bold text-lg mb-1.5">ເຄື່ອງແກ້ໂຈດທຸກສູດ</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          ປ້ອນຄ່າຕົວເລກເພື່ອຄິດໄລ່ສູດຟີຊິກ, ເຄມີ ແລະ ຄະນິດສາດ ພ້ອມສະແດງຂັ້ນຕອນວິທີແກ້ລະອຽດ.
+        </p>
+      </div>
+      <div class="p-4 rounded-2xl bg-slate-800/70 border border-slate-700">
+        <div class="text-2xl mb-3">📝</div>
+        <h3 class="font-bold text-lg mb-1.5">ຄັງຂໍ້ສອບ 138 ຊຸດ</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          ຝຶກເຮັດແບບສອບປະຈຳບົດ, ຂໍ້ສອບນັກຮຽນເກັ່ງ ແລະ ຂໍ້ສອບເສັງຈົບຊັ້ນ ມ.4 ແລະ ມ.7 ພ້ອມສະເຫຼີຍ.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-14 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">ແພັກເກດ Premium</h2>
+      <p class="text-sm sm:text-base text-slate-600">
+        <strong>Premium ໃຊ້ໄດ້:</strong> ແກ້ໂຈດທຸກສູດ, ຂໍ້ສອບນັກຮຽນເກັ່ງ ແລະ ສອບເສັງຈົບຊັ້ນ ພ້ອມວິທີແກ້. ບົດຮຽນ ແລະ ແບບສອບປະຈຳບົດ ໃຊ້ຟຣີ.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- Free Plan -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">ບໍ່ຈຳກັດມື້</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-4">ຟຣີ</h3>
+          <div class="text-3xl font-extrabold text-slate-900 my-3">0 ກີບ</div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            ບົດຮຽນ, ສະໄລ້, ຊິມ ແລະ ແບບສອບປະຈຳບົດ. ເປີດໃຊ້ງານໄດ້ທັນທີ
+          </p>
+        </div>
+        <a href="#subjects" class="w-full text-center py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">
+          ເລີ່ມໃຊ້ຟຣີທັນທີ
+        </a>
+      </div>
+
+      <!-- 1 Month Plan -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">30 ມື້</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-4">1 ເດືອນ</h3>
+          <div class="text-3xl font-extrabold text-slate-900 my-3">50.000 ກີບ</div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            ລອງໃຊ້, ຊ່ວງກ່ອນສອບ. ປົດລັອກເຄື່ອງແກ້ໂຈດ ແລະ ຄັງຂໍ້ສອບທັງໝົດ
+          </p>
+        </div>
+        <button onclick="selectPlan('1 ເດືອນ (50.000 ກີບ)')" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-sm transition">
+          ເລືອກແພັກເກດນີ້
+        </button>
+      </div>
+
+      <!-- 1 Semester Plan (Recommended) -->
+      <div class="bg-white rounded-2xl p-6 border-2 border-blue-600 shadow-lg shadow-blue-600/10 relative flex flex-col justify-between">
+        <span class="absolute -top-3 right-5 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+          ແນະນຳ
+        </span>
+        <div>
+          <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">150 ມື້</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-4">1 ພາກຮຽນ</h3>
+          <div class="text-3xl font-extrabold text-blue-600 my-3">150.000 ກີບ</div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            ນັກຮຽນສ່ວນຫຼາຍເລືອກໃຊ້ ຄຸ້ມຄ່າຕະຫຼອດພາກຮຽນ
+          </p>
+        </div>
+        <button onclick="selectPlan('1 ພາກຮຽນ (150.000 ກີບ)')" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition">
+          ເລືອກແພັກເກດນີ້
+        </button>
+      </div>
+
+      <!-- 1 Year Plan -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">365 ມື້</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-4">1 ປີ</h3>
+          <div class="text-3xl font-extrabold text-slate-900 my-3">250.000 ກີບ</div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            ກຽມສອບຈົບຊັ້ນ ມ.4 ແລະ ມ.7 ຄົບທຸກວິຊາຕະຫຼອດປີການສຶກສາ
+          </p>
+        </div>
+        <button onclick="selectPlan('1 ປີ (250.000 ກີບ)')" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-sm transition">
+          ເລືອກແພັກເກດນີ້
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-8 px-4 text-center text-sm text-slate-500">
+    <p class="font-semibold text-slate-700">BailanClass · ອາຈານ ຕານຊິງ ແຊ່ເຕິນ · ມ.ສ ຜາຕັ້ງ</p>
+    <p class="mt-1">ແພລດຟອມການຮຽນ-ການສອນອອນລາຍ ສຳລັບນັກຮຽນຊັ້ນມັດທະຍົມ ມ.4–ມ.7</p>
+  </footer>
+
+  <!-- Interactive Lesson & Quiz Modal -->
+  <div id="lesson-modal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <h3 id="modal-title" class="text-xl font-extrabold text-slate-900">ບົດຮຽນຕົວຢ່າງ</h3>
+        <button onclick="closeLessonModal()" class="w-8 h-8 rounded-lg hover:bg-slate-100 text-slate-500 font-bold">✕</button>
+      </div>
+      <div id="modal-body" class="py-4 space-y-4 text-sm text-slate-700"></div>
+    </div>
+  </div>
+
+  <script>
+    // Filter subjects by grade
+    function filterGrade(grade) {
+      document.querySelectorAll('.grade-btn').forEach(btn => {
+        if (btn.dataset.grade === grade) {
+          btn.classList.add('bg-white', 'text-blue-600', 'shadow-sm', 'font-bold');
+          btn.classList.remove('text-slate-600', 'font-semibold');
+        } else {
+          btn.classList.remove('bg-white', 'text-blue-600', 'shadow-sm', 'font-bold');
+          btn.classList.add('text-slate-600', 'font-semibold');
+        }
+      });
+
+      document.querySelectorAll('.subject-card').forEach(card => {
+        const grades = card.dataset.grades.split(',');
+        if (grade === 'all' || grades.includes(grade)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Lesson content data
+    const lessons = {
+      physics: {
+        title: '⚡ ວິຊາຟີຊິກ: ການເຄື່ອນທີ່ຊື່ສະໝ່ຳສະເໝີ',
+        html: `
+          <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100">
+            <p class="font-bold text-blue-900 mb-1">ສູດຄິດໄລ່ຄວາມໄວ: v = s / t</p>
+            <p class="text-xs text-blue-700">ທົດລອງປ້ອນຄ່າໄລຍະທາງ (s) ແລະ ເວລາ (t) ເພື່ອຄິດໄລ່ທັນທີ:</p>
+            <div class="grid grid-cols-2 gap-2 mt-3">
+              <input id="phys-s" type="number" value="100" placeholder="ໄລຍະທາງ (m)" class="px-3 py-1.5 rounded-lg border border-blue-200 bg-white text-sm" />
+              <input id="phys-t" type="number" value="5" placeholder="ເວລາ (s)" class="px-3 py-1.5 rounded-lg border border-blue-200 bg-white text-sm" />
+            </div>
+            <button onclick="calcPhysics()" class="mt-2.5 w-full py-1.5 rounded-lg bg-blue-600 text-white font-bold text-xs">ຄິດໄລ່ຄວາມໄວ (v)</button>
+            <p id="phys-res" class="mt-2 font-bold text-blue-900 text-center">ຜົນລັບ: v = 20 m/s</p>
+          </div>
+          <div>
+            <p class="font-bold mb-2">ແບບສອບສັ້ນ: ຖ້າລົດແລ່ນໄດ້ 120m ໃນເວລາ 6 ວິນາທີ ຄວາມໄວແມ່ນເທົ່າໃດ?</p>
+            <div class="space-y-2">
+              <button onclick="checkQuiz(this, true)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ກ. 20 m/s</button>
+              <button onclick="checkQuiz(this, false)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ຂ. 15 m/s</button>
+            </div>
+          </div>
+        `
+      },
+      chemistry: {
+        title: '🧪 ວິຊາເຄມີ: ການຊັ່ງຊາສົມຜົນເຄມີ',
+        html: `
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-100">
+            <p class="font-bold text-emerald-900">ປະຕິກິລິຍາການເກີດນ້ຳ:</p>
+            <p class="text-base font-mono font-bold text-emerald-800 mt-1">2H₂ + O₂ → 2H₂O</p>
+          </div>
+          <div>
+            <p class="font-bold mb-2">ແບບສອບສັ້ນ: ໂມເລກຸນຂອງນ້ຳ (H₂O) ປະກອບດ້ວຍອາໂຕມຮີໂດຣແຊນຈັກອາໂຕມ?</p>
+            <div class="space-y-2">
+              <button onclick="checkQuiz(this, false)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ກ. 1 ອາໂຕມ</button>
+              <button onclick="checkQuiz(this, true)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ຂ. 2 ອາໂຕມ</button>
+            </div>
+          </div>
+        `
+      },
+      math: {
+        title: '📐 ວິຊາຄະນິດສາດ: ສົມຜົນຂັ້ນສອງ',
+        html: `
+          <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-100">
+            <p class="font-bold text-indigo-900">ຮູບຮ່າງທົ່ວໄປ: ax² + bx + c = 0</p>
+            <p class="text-xs text-indigo-700 mt-1">ຄ່າແຍກ Δ = b² - 4ac</p>
+          </div>
+          <div>
+            <p class="font-bold mb-2">ແບບສອບສັ້ນ: ໃຈຜົນຂອງສົມຜົນ x² - 9 = 0 ແມ່ນຂໍ້ໃດ?</p>
+            <div class="space-y-2">
+              <button onclick="checkQuiz(this, true)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ກ. x = 3 ແລະ x = -3</button>
+              <button onclick="checkQuiz(this, false)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ຂ. x = 9 ເທົ່ານັ້ນ</button>
+            </div>
+          </div>
+        `
+      },
+      biology: {
+        title: '🧬 ວິຊາຊີວະວິທະຍາ: ໂຄງສ້າງຂອງເຊວ',
+        html: `
+          <div class="p-3.5 rounded-xl bg-teal-50 border border-teal-100">
+            <p class="font-bold text-teal-900">ໄມໂທຄອນເດຣຍ (Mitochondria)</p>
+            <p class="text-xs text-teal-700 mt-1">ເຮັດໜ້າທີ່ສ້າງພະລັງງານ ATP ໃຫ້ແກ່ເຊວ.</p>
+          </div>
+          <div>
+            <p class="font-bold mb-2">ແບບສອບສັ້ນ: ພາກສ່ວນໃດຂອງເຊວທີ່ຄວບຄຸມລັກສະນະທາງພັນທຸກຳ?</p>
+            <div class="space-y-2">
+              <button onclick="checkQuiz(this, true)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ກ. ແກ່ນເຊວ (Nucleus)</button>
+              <button onclick="checkQuiz(this, false)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ຂ. ເຈ້ຍຫຸ້ມເຊວ</button>
+            </div>
+          </div>
+        `
+      },
+      lao: {
+        title: '📖 ວິຊາພາສາລາວ: ຫຼັກໄວຍາກອນ',
+        html: `
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-100">
+            <p class="font-bold text-amber-900">ປະເພດຂອງຄຳໃນພາສາລາວ</p>
+            <p class="text-xs text-amber-800 mt-1">ແບ່ງອອກເປັນ 7 ປະເພດຄື: ຄຳນາມ, ຄຳແທນນາມ, ຄຳກຳມະ, ຄຳຄຸນນາມ, ຄຳເຊື່ອມ, ຄຳຕໍ່ ແລະ ຄຳອຸທານ.</p>
+          </div>
+          <div>
+            <p class="font-bold mb-2">ແບບສອບສັ້ນ: ຄຳວ່າ "ແລ່ນ, ກິນ, ນອນ" ຈັດຢູ່ໃນຄຳປະເພດໃດ?</p>
+            <div class="space-y-2">
+              <button onclick="checkQuiz(this, true)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ກ. ຄຳກຳມະ</button>
+              <button onclick="checkQuiz(this, false)" class="w-full text-left px-3.5 py-2 rounded-lg border border-slate-200 hover:bg-slate-50">ຂ. ຄຳນາມ</button>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    function openLessonModal(subject) {
+      const data = lessons[subject];
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-body').innerHTML = data.html;
+      document.getElementById('lesson-modal').classList.remove('hidden');
+    }
+
+    function closeLessonModal() {
+      document.getElementById('lesson-modal').classList.add('hidden');
+    }
+
+    function calcPhysics() {
+      const s = parseFloat(document.getElementById('phys-s').value) || 0;
+      const t = parseFloat(document.getElementById('phys-t').value) || 1;
+      const v = (s / t).toFixed(2);
+      document.getElementById('phys-res').textContent = `ຜົນລັບ: v = ${v} m/s`;
+    }
+
+    function checkQuiz(btn, isCorrect) {
+      if (isCorrect) {
+        btn.classList.add('bg-emerald-50', 'border-emerald-500', 'text-emerald-800', 'font-bold');
+        btn.textContent += ' ✅ ຖືກຕ້ອງ!';
+      } else {
+        btn.classList.add('bg-rose-50', 'border-rose-500', 'text-rose-800');
+        btn.textContent += ' ❌ ລອງໃໝ່ອີກຄັ້ງ';
+      }
+    }
+
+    function selectPlan(planName) {
+      document.getElementById('modal-title').textContent = 'ສະໝັກແພັກເກດ Premium';
+      document.getElementById('modal-body').innerHTML = `
+        <div class="p-4 rounded-xl bg-blue-50 border border-blue-200 text-blue-900">
+          <p class="font-bold">ທ່ານໄດ້ເລືອກແພັກເກດ: ${planName}</p>
+          <p class="text-xs mt-1">ສາມາດຊຳລະຜ່ານ BCEL One ແລະ ຮັບລະຫັດປົດລັອກ Premium ໄດ້ທັນທີໂດຍບໍ່ຕ້ອງສ້າງບັນຊີ.</p>
+        </div>
+        <button onclick="closeLessonModal()" class="w-full py-2.5 rounded-xl bg-blue-600 text-white font-bold text-sm">ຕົກລົງ</button>
+      `;
+      document.getElementById('lesson-modal').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
